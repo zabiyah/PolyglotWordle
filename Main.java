@@ -1,5 +1,5 @@
 import java.util.Scanner; 
-// I pledge my honor that I have abided by the Stevens Honor System. - Connor Mak and Zabiyah Khan
+// I pledge my honor that I have abided by the Stevens Honor System. - Connor Mak and Zabiyah Khan ENGR 116 RC
 public class Main {
 public static void main(String[] args) {
     System.out.println("Welcome to Wordle! Please pick a language:");
