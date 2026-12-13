@@ -6,10 +6,11 @@ public static void main(String[] args) {
     Scanner myObj = new Scanner(System.in); //Create the object
     System.out.println("English, Spanish, French, or German? ");
     String prefLang = myObj.nextLine();
-    System.out.println("You chose: "+prefLang);
+    myObj.close();
     //Make a wordle object with the language as the parameter.
     //Then, make methods (AKA functions in C++ to run the wordle program.)
     //We will probably need to put an array/list
-    Wordle game = new Wordle (prefLang); 
+    Wordle game = new Wordle (); 
+    game.play(prefLang);
 }    
 }
